@@ -23,7 +23,7 @@ def _load_config():
 cfg = _load_config()
 API_BASE = os.environ.get("API_BASE") or cfg.get("base_url", "https://api.dogrouter.ai/v1")
 API_KEY = os.environ.get("API_KEY") or cfg.get("api_key", "")
-MODEL = os.environ.get("API_MODEL") or cfg.get("model", "deepseek-v4-pro")
+MODEL = os.environ.get("API_MODEL") or cfg.get("model", "qwen3.5-flash")
 
 # ═══════ 图像生成 ═══════
 async def generate_image(prompt: str, model: str = "gpt-image-2") -> dict:
